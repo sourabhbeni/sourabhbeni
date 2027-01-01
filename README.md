@@ -27,6 +27,8 @@
 <p align="center"><img src="./cards/stats.svg" alt="GitHub stats" /> <img src="./cards/langs.svg" alt="Top languages" /></p>
 
 
-<p align="center"><img src="./cards/streak.svg" alt="GitHub streak" /> <img src="./cards/activity.svg" alt="Recent activity" /></p>
+<p align="center"><img src="./cards/streak.svg" alt="GitHub streak" /></p>
 
-<p align="center"><img src="./cards/weather.svg" alt="Irvine weather" /> <img src="./cards/cat.svg" alt="Pixel cat" /></p>
+<p align="center"><img src="./cards/room.svg" alt="The room — Irvine weather window, recent activity monitor, pixel cat" /></p>
+
+<p align="center"><img src="./cards/cat.svg" alt="Pixel cat" /></p>
