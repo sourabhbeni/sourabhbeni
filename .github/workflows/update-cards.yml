@@ -13,7 +13,7 @@ jobs:
       - name: Fetch fresh SVG cards (self-hosted, no camo)
         run: |
           mkdir -p cards
-          for n in hero views trophy stats langs streak activity weather; do
+          for n in hero views trophy stats langs streak activity weather cat; do
             curl -fsSL "https://cards.beniwal.me/api/$n" -o "cards/$n.svg"
             head -c 100 "cards/$n.svg" | grep -qi "<svg" || { echo "bad svg $n"; exit 1; }
           done
