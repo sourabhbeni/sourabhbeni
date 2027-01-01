@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="140" viewBox="0 0 420 140" role="img" aria-label="Profile views">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#121A2A"/><stop offset=".55" stop-color="#0B0F17"/><stop offset="1" stop-color="#080B11"/></linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".14"/><stop offset=".5" stop-color="#ffffff" stop-opacity=".05"/><stop offset="1" stop-color="#ffffff" stop-opacity=".02"/></linearGradient>
+<linearGradient id="mint" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#34D399"/><stop offset="1" stop-color="#06B6D4"/></linearGradient>
+<filter id="blur"><feGaussianBlur stdDeviation="34"/></filter>
+<style>text{font-family:ui-rounded,system-ui,-apple-system,'Segoe UI',sans-serif;fill:#F5F7FA}.muted{fill:#9AA7B8}.small{font-size:13px}.label{font-size:13px;fill:#9AA7B8;letter-spacing:.08em}.big{font-size:40px;font-weight:800}.title{font-size:20px;font-weight:800}.num{font-size:20px;font-weight:800}</style>
+</defs>
+<rect width="420" height="140" rx="20" fill="url(#bg)"/>
+<circle cx="50.4" cy="0" r="110" fill="#2563EB" opacity=".28" filter="url(#blur)"><animate attributeName="cx" values="50.4;92.4;50.4" dur="26s" repeatCount="indefinite"/></circle>
+<circle cx="386.40000000000003" cy="21" r="100" fill="#06B6D4" opacity=".20" filter="url(#blur)"><animate attributeName="cy" values="21;49;21" dur="30s" repeatCount="indefinite"/></circle>
+<circle cx="33.6" cy="140" r="90" fill="#7C3AED" opacity=".16" filter="url(#blur)"/>
+<rect x="8" y="8" width="404" height="124" rx="16" fill="url(#glass)" stroke="#ffffff" stroke-opacity=".16"/>
+<path d="M24 9 H396" stroke="#ffffff" stroke-opacity=".45" stroke-linecap="round"/>
+<text x="24" y="38" class="title">Profile views</text>
+<text x="24" y="58" class="small muted">@sourabhbeni · self-hosted counter</text>
+<text x="24" y="112" class="big">1</text><circle cx="372" cy="96" r="7" fill="#34D399"><animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/></circle></svg>
