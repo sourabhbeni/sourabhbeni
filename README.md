@@ -7,8 +7,6 @@
   <a href="mailto:saurabhs52031@gmail.com"><img src="./cards/button-email.svg" alt="Email" width="220" /></a>
 </p>
 
-<p align="center"><img src="./cards/hero.svg" alt="Saurabh — hero card" /></p>
-
 - 🌱 Currently learning **cybersecurity**
 - 💬 Ask me about **Python, AWS, SQL, ethical hacking**
 - ⚡ Fun fact: **privacy is a myth**
