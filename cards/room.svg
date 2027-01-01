@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="470" viewBox="0 0 700 470" role="img" aria-label="The room">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#121A2A"/><stop offset=".55" stop-color="#0B0F17"/><stop offset="1" stop-color="#080B11"/></linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".14"/><stop offset=".5" stop-color="#ffffff" stop-opacity=".05"/><stop offset="1" stop-color="#ffffff" stop-opacity=".02"/></linearGradient>
+<linearGradient id="mint" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#34D399"/><stop offset="1" stop-color="#06B6D4"/></linearGradient>
+<filter id="blur" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="34"/></filter>
+<style>text{font-family:ui-rounded,system-ui,-apple-system,'Segoe UI',sans-serif;fill:#F5F7FA}.muted{fill:#9AA7B8}.small{font-size:13px}.label{font-size:13px;fill:#9AA7B8;letter-spacing:.08em}.big{font-size:40px;font-weight:800}.title{font-size:20px;font-weight:800}.num{font-size:20px;font-weight:800}</style>
+</defs>
+<rect width="700" height="470" rx="20" fill="url(#bg)"/>
+<circle cx="84" cy="0" r="110" fill="#2563EB" opacity=".15" filter="url(#blur)"><animate attributeName="cx" values="84;154;84" dur="26s" repeatCount="indefinite"/></circle>
+<circle cx="644" cy="70.5" r="100" fill="#06B6D4" opacity=".15" filter="url(#blur)"><animate attributeName="cy" values="70.5;164.5;70.5" dur="30s" repeatCount="indefinite"/></circle>
+<circle cx="56" cy="470" r="90" fill="#7C3AED" opacity=".16" filter="url(#blur)"/>
+<rect x="8" y="8" width="684" height="454" rx="16" fill="url(#glass)" stroke="#ffffff" stroke-opacity=".16"/>
+<path d="M24 9 H676" stroke="#ffffff" stroke-opacity=".45" stroke-linecap="round"/>
+<text x="24" y="38" class="title">The room</text>
+<text x="24" y="58" class="small muted">@sourabhbeni · Irvine, California outside, GitHub inside</text>
+
+    <rect x="24" y="356" width="652" height="92" rx="14" fill="#1E293B" opacity=".55"/>
+    <line x1="24" y1="356" x2="676" y2="356" stroke="#ffffff" stroke-opacity=".14"/>
+    <ellipse cx="170" cy="430" rx="118" ry="16" fill="#7C3AED" opacity=".22"/>
+    <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#334155"/><stop offset="1" stop-color="#64748B"/></linearGradient>
+    <clipPath id="winClip"><rect x="40" y="82" width="232" height="226" rx="12"/></clipPath></defs>
+    <rect x="32" y="74" width="248" height="242" rx="16" fill="#0F172A" stroke="#ffffff" stroke-opacity=".28" stroke-width="2"/>
+    <g clip-path="url(#winClip)">
+      <rect x="40" y="82" width="232" height="226" fill="url(#sky)"/>
+      
+      <g transform="translate(112,124) scale(0.85)" opacity="0.95"><g fill="#E2E8F0"><ellipse cx="0" cy="0" rx="34" ry="16"/><ellipse cx="-24" cy="6" rx="24" ry="12"/><ellipse cx="24" cy="6" rx="26" ry="13"/><animateTransform attributeName="transform" type="translate" values="0 0;14 0;0 0" dur="16s" repeatCount="indefinite"/></g></g><g transform="translate(196,158) scale(0.62)" opacity="0.85"><g fill="#E2E8F0"><ellipse cx="0" cy="0" rx="34" ry="16"/><ellipse cx="-24" cy="6" rx="24" ry="12"/><ellipse cx="24" cy="6" rx="26" ry="13"/><animateTransform attributeName="transform" type="translate" values="0 0;14 0;0 0" dur="21s" repeatCount="indefinite"/></g></g>
+      
+      
+      <path d="M40 268 Q110 232 168 262 T272 256 V308 H40 Z" fill="#14532D" opacity=".75"/>
+      <rect x="40" y="82" width="232" height="226" fill="#ffffff" opacity=".05"/>
+    </g>
+    <line x1="156" y1="82" x2="156" y2="308" stroke="#0F172A" stroke-width="7" opacity=".65"/>
+    <line x1="40" y1="195" x2="272" y2="195" stroke="#0F172A" stroke-width="7" opacity=".65"/>
+    <rect x="24" y="314" width="264" height="12" rx="6" fill="#ffffff" fill-opacity=".20"/>
+    <text x="52" y="248" font-size="44" font-weight="800">61°F</text>
+    <text x="52" y="276" font-size="17" font-weight="700">Overcast</text>
+    <text x="52" y="298" font-size="11" fill="#E2E8F0">Irvine · feels 62° · 96% · 4 mph</text>
+    <rect x="330" y="82" width="338" height="262" rx="16" fill="#020617" stroke="#34D399" stroke-opacity=".45" stroke-width="2"/>
+    <rect x="342" y="94" width="314" height="238" rx="10" fill="#0B1220"/>
+    <circle cx="362" cy="114" r="5" fill="#F87171"/><circle cx="380" cy="114" r="5" fill="#FACC15"/><circle cx="398" cy="114" r="5" fill="#34D399"/>
+    <text x="416" y="120" font-size="15" font-weight="800">Recent activity</text>
+    <line x1="342" y1="130" x2="656" y2="130" stroke="#ffffff" stroke-opacity=".12"/>
+    <g><circle cx="356" cy="146" r="5" fill="#34D399"/><text x="370" y="142" font-size="16" font-weight="700">sourabhbeni</text><text x="370" y="160" font-size="12" class="muted">HTML · 3 stars · 2027-01-01</text></g><g><circle cx="356" cy="188" r="5" fill="#34D399"/><text x="370" y="184" font-size="16" font-weight="700">github-cards-app</text><text x="370" y="202" font-size="12" class="muted">Dockerfile · 0 stars · 2027-01-01</text></g><g><circle cx="356" cy="230" r="5" fill="#34D399"/><text x="370" y="226" font-size="16" font-weight="700">aegis-lens</text><text x="370" y="244" font-size="12" class="muted">JavaScript · 1 star · 2026-12-28</text></g><g><circle cx="356" cy="272" r="5" fill="#34D399"/><text x="370" y="268" font-size="16" font-weight="700">Terminus</text><text x="370" y="286" font-size="12" class="muted">Objective-C · 1 star · 2026-12-28</text></g><g><circle cx="356" cy="314" r="5" fill="#34D399"/><text x="370" y="310" font-size="16" font-weight="700">Terminus-upstream</text><text x="370" y="328" font-size="12" class="muted">— · 0 stars · 2026-12-27</text></g>
+    <rect x="478" y="344" width="42" height="26" fill="#334155"/>
+    <rect x="438" y="368" width="122" height="10" rx="5" fill="#475569"/>
+    <rect x="306" y="378" width="382" height="14" rx="7" fill="#92400E" opacity=".85"/>
+    <rect x="330" y="392" width="14" height="52" fill="#78350F"/><rect x="654" y="392" width="14" height="52" fill="#78350F"/>
+    <rect x="420" y="402" width="160" height="12" rx="6" fill="#1F2937" stroke="#ffffff" stroke-opacity=".18"/>
+    <circle cx="646" cy="64" r="7" fill="#FACC15" opacity=".9"><animate attributeName="opacity" values=".5;1;.5" dur="3s" repeatCount="indefinite"/></circle>
+    <path d="M646 71 L622 118 H670 Z" fill="#FACC15" opacity=".10"/>
+    <g transform="translate(96,348) scale(1.55)"><g>
+      <rect x="38" y="34" width="10" height="26" rx="2" fill="#F59E0B"><animateTransform attributeName="transform" type="rotate" values="-7 38 60;11 38 60;-7 38 60" dur="1.8s" repeatCount="indefinite"/></rect>
+      <rect x="0" y="18" width="44" height="30" rx="2" fill="#FBBF24"/><rect x="2" y="2" width="10" height="14" rx="2" fill="#FBBF24"/><rect x="30" y="2" width="10" height="14" rx="2" fill="#FBBF24"/>
+      <rect x="4" y="5" width="5" height="7" rx="2" fill="#FDE68A"/><rect x="33" y="5" width="5" height="7" rx="2" fill="#FDE68A"/>
+      <rect x="9" y="24" width="7" height="9" rx="2" fill="#111827"><animate attributeName="height" values="9;9;1;9" dur="4.4s" repeatCount="indefinite"/></rect>
+      <rect x="27" y="24" width="7" height="9" rx="2" fill="#111827"><animate attributeName="height" values="9;9;1;9" dur="4.4s" repeatCount="indefinite"/></rect>
+      <rect x="19" y="34" width="6" height="4" rx="2" fill="#F472B6"/><rect x="6" y="48" width="9" height="8" rx="2" fill="#F59E0B"/><rect x="29" y="48" width="9" height="8" rx="2" fill="#F59E0B"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -2.5;0 0" dur="5s" repeatCount="indefinite"/>
+    </g></g>
+    <text x="196" y="408" class="small muted">weather out the window · repos on the monitor</text></svg>
