@@ -2,9 +2,9 @@
 <p align="center">Cybersecurity student in Irvine, California — building, breaking, and learning in public.</p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/saurabh-saurabh-b55b9724a"><img src="./cards/button-linkedin.svg" alt="LinkedIn" width="220" /></a>
-  <a href="https://beniwal.me"><img src="./cards/button-website.svg" alt="beniwal.me" width="220" /></a>
-  <a href="mailto:saurabhs52031@gmail.com"><img src="./cards/button-email.svg" alt="Email" width="220" /></a>
+  <a href="https://linkedin.com/in/saurabh-saurabh-b55b9724a"><img src="./cards/button-linkedin.svg" alt="LinkedIn" width="112" /></a>
+  <a href="https://beniwal.me"><img src="./cards/button-website.svg" alt="beniwal.me" width="112" /></a>
+  <a href="mailto:saurabhs52031@gmail.com"><img src="./cards/button-email.svg" alt="Email" width="112" /></a>
 </p>
 
 - 🌱 Currently learning **cybersecurity**
