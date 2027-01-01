@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="340" viewBox="0 0 860 340" role="img" aria-label="Hi, I&#39;m Saurabh">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#121A2A"/><stop offset=".55" stop-color="#0B0F17"/><stop offset="1" stop-color="#080B11"/></linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".14"/><stop offset=".5" stop-color="#ffffff" stop-opacity=".05"/><stop offset="1" stop-color="#ffffff" stop-opacity=".02"/></linearGradient>
+<linearGradient id="mint" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#34D399"/><stop offset="1" stop-color="#06B6D4"/></linearGradient>
+<filter id="blur"><feGaussianBlur stdDeviation="34"/></filter>
+<style>text{font-family:ui-rounded,system-ui,-apple-system,'Segoe UI',sans-serif;fill:#F5F7FA}.muted{fill:#9AA7B8}.small{font-size:13px}.label{font-size:13px;fill:#9AA7B8;letter-spacing:.08em}.big{font-size:40px;font-weight:800}.title{font-size:20px;font-weight:800}.num{font-size:20px;font-weight:800}</style>
+</defs>
+<rect width="860" height="340" rx="20" fill="url(#bg)"/>
+<circle cx="103.2" cy="0" r="110" fill="#2563EB" opacity=".28" filter="url(#blur)"><animate attributeName="cx" values="103.2;189.2;103.2" dur="26s" repeatCount="indefinite"/></circle>
+<circle cx="791.2" cy="51" r="100" fill="#06B6D4" opacity=".20" filter="url(#blur)"><animate attributeName="cy" values="51;118.99999999999999;51" dur="30s" repeatCount="indefinite"/></circle>
+<circle cx="68.8" cy="340" r="90" fill="#7C3AED" opacity=".16" filter="url(#blur)"/>
+<rect x="8" y="8" width="844" height="324" rx="16" fill="url(#glass)" stroke="#ffffff" stroke-opacity=".16"/>
+<path d="M24 9 H836" stroke="#ffffff" stroke-opacity=".45" stroke-linecap="round"/>
+<text x="24" y="38" class="title">Hi, I&#39;m Saurabh</text>
+<text x="24" y="58" class="small muted">@sourabhbeni · tiny room, self-hosted</text>
+
+    <rect x="520" y="58" width="290" height="220" rx="18" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".14"/>
+    <rect x="556" y="92" width="160" height="104" rx="10" fill="#0B1220" stroke="#34D399" stroke-opacity=".5"/>
+    <rect x="570" y="108" height="7" rx="3.5" fill="#34D399"><animate attributeName="width" values="20;110;20" dur="2.4s" repeatCount="indefinite"/></rect><rect x="570" y="128" height="7" rx="3.5" fill="#06B6D4"><animate attributeName="width" values="20;96;20" dur="2.9s" repeatCount="indefinite"/></rect><rect x="570" y="148" height="7" rx="3.5" fill="#34D399"><animate attributeName="width" values="20;82;20" dur="3.4s" repeatCount="indefinite"/></rect><rect x="570" y="168" height="7" rx="3.5" fill="#06B6D4"><animate attributeName="width" values="20;68;20" dur="3.9s" repeatCount="indefinite"/></rect>
+    <rect x="540" y="214" width="250" height="10" rx="5" fill="#ffffff" fill-opacity=".18"/>
+    <circle cx="766" cy="92" r="18" fill="#FACC15" opacity=".8"><animate attributeName="opacity" values=".55;.95;.55" dur="3s" repeatCount="indefinite"/></circle>
+    <g><ellipse cx="742" cy="246" rx="34" ry="20" fill="#1F2937"/><circle cx="716" cy="230" r="17" fill="#1F2937"/><path d="M704 218 l-4-14 13 8zM728 218 l4-14-13 8z" fill="#1F2937"/><circle cx="710" cy="230" r="2.5" fill="#34D399"><animate attributeName="opacity" values="1;1;0;1" dur="4s" repeatCount="indefinite"/></circle><circle cx="722" cy="230" r="2.5" fill="#34D399"><animate attributeName="opacity" values="1;1;0;1" dur="4s" repeatCount="indefinite"/></circle><path d="M774 244 q34-8 26-38" stroke="#1F2937" stroke-width="9" fill="none" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" values="-4 774 244;7 774 244;-4 774 244" dur="2.6s" repeatCount="indefinite"/></path></g>
+    <text x="24" y="104" class="small muted">Cybersecurity student · Irvine, California</text>
+    <text x="24" y="148" class="num">Privacy is a myth.</text>
+    <text x="24" y="190" class="small muted">Python · AWS · SQL · ethical hacking</text>
+    <rect x="24" y="222" width="190" height="40" rx="20" fill="url(#mint)"/><text x="119" y="248" text-anchor="middle" class="small" font-weight="800" fill="#06281D">beniwal.me</text></svg>
