@@ -18,4 +18,4 @@
     <text x="24" y="128" class="big">61°F</text>
     <text x="170" y="104" class="num">Overcast</text>
     <text x="170" y="130" class="small muted">Feels 64°F · humidity 95% · wind 1 mph</text>
-    <circle cx="452" cy="92" r="28" fill="#FACC15" opacity=".85"><animate attributeName="r" values="26;30;26" dur="4s" repeatCount="indefinite"/></circle></svg>
+    <circle cx="456" cy="92" r="26" fill="#FACC15" opacity=".85"><animate attributeName="r" values="24;28;24" dur="4s" repeatCount="indefinite"/></circle></svg>
