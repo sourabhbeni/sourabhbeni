@@ -14,4 +14,4 @@
 <path d="M24 9 H396" stroke="#ffffff" stroke-opacity=".45" stroke-linecap="round"/>
 <text x="24" y="38" class="title">Profile views</text>
 <text x="24" y="58" class="small muted">@sourabhbeni · self-hosted counter</text>
-<text x="24" y="108" class="big">7</text><text x="96" y="108" class="small muted">total views</text><circle cx="380" cy="88" r="7" fill="#34D399"><animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/></circle></svg>
+<text x="24" y="108" class="big">8</text><text x="96" y="108" class="small muted">total views</text><circle cx="380" cy="88" r="7" fill="#34D399"><animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/></circle></svg>
